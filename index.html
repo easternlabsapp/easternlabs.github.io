@@ -3,239 +3,77 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>EasternLabs — A solo workshop for practical digital experiments</title>
-  <meta name="description" content="EasternLabs builds modern, intelligent tools for professionals. SolidNote is our flagship app for site audits and punch lists.">
+  <title>Colin</title>
+  <meta name="description" content="Colin, sales and marketing professional.">
   <link rel="icon" type="image/png" href="/img/favicon.png">
-  <link rel="apple-touch-icon" href="/img/favicon.png">
-  <script src="https://cdn.tailwindcss.com"></script>
   <link href="https://fonts.googleapis.com/css2?family=VT323&family=Roboto+Mono:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/css/main.css">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { background: #fff; color: #000; font-family: 'Roboto Mono', monospace; font-size: 15px; line-height: 24px; }
+    main { max-width: 704px; margin: 0 auto; padding: clamp(64px, 38vh, 384px) 24px 192px; }
+    h1, h2 { font-family: 'VT323', monospace; font-weight: 400; font-size: 24px; line-height: 24px; }
+    .intro-primary { display: flex; justify-content: space-between; }
+    .secondary { color: #666; }
+    section { margin-top: 64px; }
+    h2 { margin-bottom: 32px; }
+    ul { list-style: none; display: grid; gap: 12px; }
+    .row { display: grid; grid-template-columns: 160px 1fr; column-gap: 16px; color: inherit; text-decoration: none; overflow-wrap: anywhere; }
+    a.row:hover > :first-child, a.row:focus-visible > :first-child { text-decoration: underline; text-underline-offset: 3px; }
+    footer { margin-top: 96px; font-size: 13px; }
+    footer a { color: inherit; }
+    main { padding-bottom: 48px; }
+    @media (max-width: 540px) { .row { grid-template-columns: 1fr; } }
+  </style>
 </head>
 <body>
-
-  <!-- Unified Navigation -->
-  <nav class="main-nav">
-    <a href="/" class="nav-brand">EasternLabs</a>
-    <div class="nav-links" id="navLinks">
-      <a href="#solidnote-deep-dive" class="nav-link">SolidNote</a>
-      <a href="mailto:support@easternlabs.app" class="btn-login">Contact</a>
-    </div>
-  </nav>
-
-  <!-- Welcome Hero Section -->
-  <main class="hero-section bg-gradient-to-b from-blue-50 to-white py-16 px-6 text-center">
-    <h1 class="text-5xl md:text-6xl font-bold text-blue-900 mb-4">A solo workshop for practical digital experiments.</h1>
-    <p class="text-xl text-gray-700 mb-12 max-w-2xl mx-auto">
-      EasternLabs is a collection of software projects, prototypes, and explorations in product design, engineering, and intelligent systems.
-    </p>
-    
-    <!-- Featured Product Highlight -->
-    <div class="max-w-6xl mx-auto">
-      <div class="bg-white rounded-lg shadow-lg overflow-hidden">
-        <div class="grid md:grid-cols-2 gap-4 lg:gap-8 p-8 md:p-12">
-          <div class="flex flex-col justify-center items-center md:items-start text-center md:text-left order-1 md:order-1">
-            <h2 class="text-3xl font-bold text-blue-800 mb-4">SolidNote 📋</h2>
-            <p class="text-lg text-gray-700 mb-6">
-              The fastest site audit and punch list tool for field professionals.
-            </p>
-            <p class="text-gray-600 mb-8">
-              Capture annotated site photos, log issues, and auto-generate PDFs in seconds. Our flagship app is built for professionals who demand speed and precision.
-            </p>
-            <div class="flex w-full justify-center">
-              <a href="https://apps.apple.com/us/app/solidnote/id6749011002" class="btn-hero text-center" style="background-color: #000; color: white;" target="_blank" rel="noopener noreferrer">Download on the App Store</a>
-            </div>
-          </div>
-          <div class="flex items-center justify-center w-full order-2 md:order-2 min-h-80">
-            <img src="/img/solidnote hero.png" alt="SolidNote Dashboard" class="w-full max-w-xs h-auto" style="object-fit: contain; border: none; background: transparent;">
-          </div>
-        </div>
+  <main>
+    <header>
+      <div class="intro-primary">
+        <h1>Colin</h1>
+        <time id="clock"></time>
       </div>
-    </div>
+      <p class="secondary">sales and marketing professional</p>
+    </header>
+
+    <section aria-labelledby="past">
+      <h2 id="past" class="secondary">past</h2>
+      <ul>
+        <li class="row"><span>Alertus</span><span class="secondary">SDR to Channel Sales Manager; sourced $4.2M in pipeline</span></li>
+        <li class="row"><span>ICR</span><span class="secondary">Investor relations intern, analyzing tech-sector IPOs</span></li>
+        <li class="row"><span>Loyola Maryland</span><span class="secondary">B.B.A. in Marketing, minor in Information Systems</span></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="projects">
+      <h2 id="projects" class="secondary">projects</h2>
+      <ul>
+        <li><a class="row" href="https://apps.apple.com/us/app/solidnote/id6749011002" target="_blank" rel="noopener noreferrer"><span>SolidNote</span><span class="secondary">Site audits and punch lists for field professionals</span></a></li>
+        <li><a class="row" href="/tapped/"><span>Tapped</span><span class="secondary">US drinking-water compliance records for your area</span></a></li>
+      </ul>
+    </section>
+
+    <section aria-labelledby="contact">
+      <h2 id="contact" class="secondary">contact</h2>
+      <ul>
+        <li><a class="row" href="mailto:colinhatton19@gmail.com"><span>Mail</span><span class="secondary">colinhatton19@gmail.com</span></a></li>
+        <li><a class="row" href="https://www.linkedin.com/in/colinmhatton/" target="_blank" rel="noopener noreferrer"><span>LinkedIn</span><span class="secondary">in/colinmhatton</span></a></li>
+      </ul>
+    </section>
+
+    <footer class="secondary">
+      <a href="/solidnote/privacy/">SolidNote Privacy</a> &middot; <a href="/tapped/privacy/">Tapped Privacy</a>
+    </footer>
   </main>
 
-  <!-- SolidNote Deep Dive -->
-  <section id="solidnote-deep-dive" class="product-block bg-white">
-    <div class="block-container">
-      <div class="block-content">
-        <h2 class="product-title">SolidNote 📋</h2>
-        <p class="text-lg text-gray-700 mb-6">
-          Capture annotated site photos, log issues, and auto-generate PDFs to share with your team in seconds.
-        </p>
-        <ul class="feature-list text-gray-600">
-          <li>Rapid-fire punch list creation</li>
-          <li>Instant photo annotation</li>
-          <li>Offline-first capability</li>
-          <li>Professional PDF report generation</li>
-        </ul>
-        <div class="mt-8">
-           <!-- App Store Sticker Integration -->
-           <a href="https://apps.apple.com/us/app/solidnote/id6749011002" class="app-store-sticker" target="_blank" rel="noopener noreferrer" style="display:inline-flex; transform:none; margin:0;">
-            <div class="app-store-sticker-text">
-              <span class="app-store-sticker-subtitle">Download on the</span>
-              <span class="app-store-sticker-title">App Store</span>
-            </div>
-          </a>
-        </div>
-      </div>
-      <div class="block-visual">
-        <img src="/img/solidnote hero2.png" alt="SolidNote Action Shot" class="block-visual-img">
-      </div>
-    </div>
-  </section>
-
-  <!-- Consolidated Footer -->
-  <footer class="main-footer">
-    <div class="footer-grid">
-      <div class="footer-col">
-        <h4>EasternLabs</h4>
-        <p>A solo workshop for practical digital experiments.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Products</h4>
-        <ul>
-          <li><a href="#solidnote-deep-dive">SolidNote</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Resources</h4>
-        <ul>
-          <li><a href="#">Support</a></li>
-          <li><a href="#" id="solidNotePrivacyBtn">SolidNote Privacy Policy</a></li>
-          <li><a href="https://easternlabs.app/tapped/privacy/" target="_blank" rel="noopener noreferrer">Tapped Privacy Policy</a></li>
-          <li><a href="#" id="termsServiceBtn">Terms of Service</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Connect</h4>
-        <ul>
-          <li><a href="mailto:support@easternlabs.app">Contact Us</a></li>
-          <li><a href="#">Twitter/X</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <p>© 2025 EasternLabs. All rights reserved.</p>
-    </div>
-  </footer>
-
-  <script src="/js/main.js?v=3"></script>
-
-  <!-- Modals -->
-  <div id="solidNotePrivacyModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="solidNotePrivacyTitle">
-    <div class="modal-content">
-      <button class="close-modal" aria-label="Close modal" onclick="closePolicyModal('solidNotePrivacyModal')">&times;</button>
-      <div class="policy-text">
-        <h2 id="solidNotePrivacyTitle">Privacy Policy for SolidNote</h2>
-        <p><strong>Last updated:</strong> July 2025</p>
-
-        <h3>Introduction</h3>
-        <p>SolidNote ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our mobile appli[...]</p>
-
-        <h3>Information We Collect</h3>
-        
-        <h4>Information You Provide</h4>
-        <ul>
-          <li>Project and issue data you create within the app</li>
-          <li>Photos you take and store within the app</li>
-          <li>Account information (if you choose to create an account)</li>
-        </ul>
-
-        <h4>Automatically Collected Information</h4>
-        <ul>
-          <li>Device information (device type, operating system version)</li>
-          <li>App usage statistics</li>
-          <li>Crash reports and performance data</li>
-        </ul>
-
-        <h4>Subscription Information</h4>
-        <ul>
-          <li>Payment information (processed securely through Apple/Google)</li>
-          <li>Subscription status and renewal dates</li>
-        </ul>
-
-        <h3>How We Use Your Information</h3>
-        <p>We use the information we collect to:</p>
-        <ul>
-          <li>Provide and maintain the SolidNote service</li>
-          <li>Process your subscription payments</li>
-          <li>Improve our app functionality and user experience</li>
-          <li>Send you important updates about the app</li>
-          <li>Provide customer support</li>
-        </ul>
-
-        <h3>Data Storage and Security</h3>
-
-        <h4>Local Storage</h4>
-        <ul>
-          <li>Your project data and photos are stored locally on your device</li>
-          <li>We do not have access to your local data unless you explicitly share it</li>
-        </ul>
-
-        <h4>Cloud Storage (Coming Soon)</h4>
-        <ul>
-          <li>When cloud sync is implemented, your data will be encrypted and stored securely</li>
-          <li>You will have control over what data is synced</li>
-        </ul>
-
-        <h3>Third-Party Services</h3>
-
-        <h4>RevenueCat</h4>
-        <ul>
-          <li>We use RevenueCat to manage subscriptions</li>
-          <li>RevenueCat processes payment information according to their privacy policy</li>
-          <li>No personal data is shared with RevenueCat beyond what's necessary for subscription management</li>
-        </ul>
-
-        <h4>Apple/Google</h4>
-        <ul>
-          <li>Payment processing is handled by Apple App Store or Google Play Store</li>
-          <li>These platforms have their own privacy policies governing payment data</li>
-        </ul>
-
-        <h3>Your Rights</h3>
-        <p>You have the right to:</p>
-        <ul>
-          <li>Access your personal data</li>
-          <li>Request deletion of your data</li>
-          <li>Opt out of data collection (where applicable)</li>
-          <li>Cancel your subscription at any time</li>
-        </ul>
-
-        <h3>Children's Privacy</h3>
-        <p>SolidNote is not intended for children under 13. We do not knowingly collect personal information from children under 13.</p>
-
-        <h3>Changes to This Policy</h3>
-        <p>We may update this Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy in the app.</p>
-
-        <h3>Contact Us</h3>
-        <p>If you have questions about this Privacy Policy, please contact us at:</p>
-        <p>
-          <strong>Email:</strong> <a href="mailto:support@easternlabs.app" style="color: var(--color-eastern-blue);">support@easternlabs.app</a><br>
-          <strong>Website:</strong> <a href="https://easternlabs.app" style="color: var(--color-eastern-blue);">https://easternlabs.app</a>
-        </p>
-
-        <h3>Data Retention</h3>
-        <ul>
-          <li>Local data is retained until you delete it or uninstall the app</li>
-          <li>Subscription data is retained as required by law and for billing purposes</li>
-          <li>You can request deletion of your data at any time</li>
-        </ul>
-
-        <h3>International Users</h3>
-        <p>If you are using SolidNote from outside the United States, please note that your information may be transferred to and processed in the United States, where our servers are located.</p>
-      </div>
-    </div>
-  </div>
-
-  <div id="termsServiceModal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="termsServiceTitle">
-    <div class="modal-content">
-      <button class="close-modal" aria-label="Close modal" onclick="closePolicyModal('termsServiceModal')">&times;</button>
-      <div class="policy-text">
-        <h2 id="termsServiceTitle">Terms of Service</h2>
-        <p>Content coming soon...</p>
-      </div>
-    </div>
-  </div>
-
+  <script>
+    const clock = document.getElementById('clock');
+    function tick() {
+      clock.textContent = new Date()
+        .toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' })
+        .replace(/\s/g, '').toLowerCase();
+    }
+    tick();
+    setInterval(tick, 10000);
+  </script>
 </body>
 </html>
